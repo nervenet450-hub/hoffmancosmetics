@@ -1,0 +1,10 @@
+{
+  "name": "Hoffman Cosmetics — Practice Portal",
+  "short_name": "Hoffman Cosmetics",
+  "description": "Dental practice portal — optimized link opens the mobile layout.",
+  "start_url": "/?view=mobile",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#fafafa",
+  "icons": []
+}
